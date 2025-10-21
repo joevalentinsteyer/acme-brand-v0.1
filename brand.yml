@@ -1,0 +1,23 @@
+brand_id: acme.brand
+version: 0.1.0
+name: "ACME Brand"
+territories: [DE, AT, CH]
+
+strategy:
+  purpose: "Make sustainable choices the default."
+  positioning: "Clean, confident minimalism with a forward-looking edge — responsibly engineered."
+  value_props: ["Effortless", "Premium feel", "Verified impact"]
+
+tone:
+  tokens_positive: ["clean","minimal","confident","responsible","forward-thinking"]
+  tokens_negative: ["ornate","playful","hedging","buzzwordy"]
+  words_must_use: ["einfach","wirksam","nachhaltig"]
+  words_banned: ["Disruption","State of the art","ganzheitlich"]
+  sentence_patterns:
+    - name: value-led
+      template: "<Verb aktiv> <konkreten Nutzen> — <ohne Bullshit>."
+
+guardrails:
+  legal_banned: ["Heilversprechen","Garantien ohne Beleg"]
+  sustainability_claims:
+    requires_proof: true
